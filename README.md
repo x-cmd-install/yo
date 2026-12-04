@@ -14,13 +14,14 @@ x install yo
 
 ## Code insight
 
-Total: **17,912** lines of code across **31** files in the top 5 languages.
+Total: **18,200** lines of code across **36** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 16,655 | 0 | 0 | 2 |
-| JavaScript | 1,257 | 107 | 261 | 27 |
-| Markdown | 0 | 134 | 35 | 1 |
+| Json | 16,921 | 0 | 0 | 4 |
+| JavaScript | 1,266 | 216 | 258 | 28 |
+| TypeScript | 13 | 7 | 4 | 1 |
+| Markdown | 0 | 140 | 41 | 2 |
 | Text | 0 | 19 | 11 | 1 |
 
 ## OpenSSF Scorecard
@@ -41,27 +42,36 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v7.0.1` (2026-04-09)
-- **Last commit**: 2026-04-09
+- **Latest**: `v8.0.0` (2026-12-04)
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 3,967 · **Forks**: 402 · **Open issues**: 617 · **Contributors**: 68
+- **Stars**: 3,967 · **Forks**: 402 · **Open issues**: 617 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 202 · **Open PRs**: 6 · **Closed issues**: 582 · **Open issues**: 35 · **Commits**: 622
+- **Releases**: 49 · **Merged PRs**: 214 · **Open PRs**: 2 · **Closed issues**: 582 · **Open issues**: 35 · **Commits**: 634
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 6 | 1 | 0 | 0 |
-| 360d | 2025-12-07 | 2 | 14 | 6 | 1 | 2 | 16 |
-| last720d | 2024-12-12 | 7 | 73 | 6 | 13 | 7 | 95 |
+| 30d | 2026-11-04 | 1 | 11 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 1 | 11 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 1 | 11 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 1 | 12 | 2 | 1 | 0 | 0 |
+| 360d | 2025-12-09 | 3 | 26 | 2 | 1 | 2 | 0 |
+| last720d | 2024-12-14 | 7 | 71 | 2 | 13 | 7 | 95 |
+
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/yo). **4** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `7.0.1` | ✅ latest |
+| Nix unstable | `7.0.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +82,4 @@ Install metadata for yo lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:34:29Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:26:58Z._
