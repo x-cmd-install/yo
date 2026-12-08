@@ -14,14 +14,14 @@ x install yo
 
 ## Code insight
 
-Total: **14,129** lines of code across **37** files in the top 5 languages.
+Total: **14,186** lines of code across **39** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 12,777 | 0 | 0 | 4 |
-| JavaScript | 1,339 | 219 | 262 | 29 |
+| JavaScript | 1,396 | 224 | 276 | 31 |
 | TypeScript | 13 | 7 | 4 | 1 |
-| Markdown | 0 | 140 | 41 | 2 |
+| Markdown | 0 | 146 | 48 | 2 |
 | Text | 0 | 19 | 11 | 1 |
 
 ## OpenSSF Scorecard
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v8.0.0` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Latest**: `v8.1.0` (2026-12-07)
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 3,966 · **Forks**: 403 · **Open issues**: 617 · **Contributors**: 69
+- **Stars**: 3,968 · **Forks**: 403 · **Open issues**: 617 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 215 · **Open PRs**: 2 · **Closed issues**: 585 · **Open issues**: 32 · **Commits**: 635
+- **Releases**: 50 · **Merged PRs**: 219 · **Open PRs**: 1 · **Closed issues**: 587 · **Open issues**: 30 · **Commits**: 639
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 12 | 2 | 0 | 0 | 13 |
-| last60d | 2026-10-07 | 1 | 12 | 2 | 0 | 0 | 13 |
-| 90d | 2026-09-07 | 1 | 12 | 2 | 0 | 0 | 13 |
-| last180d | 2026-06-09 | 1 | 13 | 2 | 1 | 0 | 13 |
-| 360d | 2025-12-11 | 3 | 27 | 2 | 2 | 1 | 29 |
-| last720d | 2024-12-16 | 7 | 72 | 2 | 15 | 5 | 96 |
+| 30d | 2026-11-08 | 2 | 16 | 0 | 0 | 0 | 17 |
+| last60d | 2026-10-09 | 2 | 16 | 1 | 0 | 0 | 17 |
+| 90d | 2026-09-09 | 2 | 16 | 1 | 0 | 0 | 17 |
+| last180d | 2026-06-11 | 2 | 17 | 1 | 1 | 0 | 17 |
+| 360d | 2025-12-13 | 4 | 31 | 1 | 2 | 1 | 33 |
+| last720d | 2024-12-18 | 8 | 76 | 1 | 15 | 5 | 100 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for yo lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:40:16Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:08:52Z._
