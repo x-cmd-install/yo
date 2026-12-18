@@ -57,12 +57,21 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 16 | 1 | 0 | 0 | 17 |
-| last60d | 2026-10-18 | 2 | 16 | 2 | 0 | 0 | 17 |
-| 90d | 2026-09-18 | 2 | 16 | 2 | 0 | 0 | 17 |
-| last180d | 2026-06-20 | 2 | 17 | 2 | 1 | 0 | 17 |
-| 360d | 2025-12-22 | 4 | 31 | 2 | 2 | 0 | 33 |
-| last720d | 2024-12-27 | 8 | 76 | 2 | 15 | 5 | 97 |
+| 30d | 2026-11-18 | 2 | 16 | 1 | 0 | 0 | 17 |
+| last60d | 2026-10-19 | 2 | 16 | 2 | 0 | 0 | 17 |
+| 90d | 2026-09-19 | 2 | 16 | 2 | 0 | 0 | 17 |
+| last180d | 2026-06-21 | 2 | 17 | 2 | 1 | 0 | 17 |
+| 360d | 2025-12-23 | 4 | 31 | 2 | 2 | 0 | 33 |
+| last720d | 2024-12-28 | 8 | 76 | 2 | 15 | 5 | 97 |
+
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/yo). **3** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `8.1.0` | ✅ latest |
+| Nix unstable | `8.1.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for yo lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:51:41Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:28:55Z._
