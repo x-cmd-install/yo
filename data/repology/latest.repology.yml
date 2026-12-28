@@ -108,3 +108,15 @@
     - 2210227279@qq.com
   licenses:
     - BSD-2-Clause
+- repo: vaur
+  srcname: yo
+  binname: yo
+  visiblename: yo
+  version: 4.3.1
+  origversion: 4.3.1-1
+  status: outdated
+  summary: CLI tool for running Yeoman generators
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - BSD
