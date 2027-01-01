@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,967 · **Forks**: 405 · **Open issues**: 617 · **Contributors**: 70
+- **Stars**: 3,967 · **Forks**: 406 · **Open issues**: 617 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 219 · **Open PRs**: 2 · **Closed issues**: 587 · **Open issues**: 30 · **Commits**: 639
+- **Releases**: 50 · **Merged PRs**: 219 · **Open PRs**: 3 · **Closed issues**: 587 · **Open issues**: 30 · **Commits**: 639
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 16 | 1 | 0 | 0 | 5 |
-| last60d | 2026-11-01 | 2 | 16 | 2 | 0 | 0 | 17 |
-| 90d | 2026-10-02 | 2 | 16 | 2 | 0 | 0 | 17 |
-| last180d | 2026-07-04 | 2 | 17 | 2 | 1 | 0 | 17 |
-| 360d | 2026-01-05 | 4 | 31 | 2 | 2 | 0 | 33 |
-| last720d | 2025-01-10 | 8 | 76 | 2 | 15 | 4 | 97 |
+| 30d | 2026-12-02 | 2 | 16 | 2 | 0 | 0 | 5 |
+| last60d | 2026-11-02 | 2 | 16 | 3 | 0 | 0 | 17 |
+| 90d | 2026-10-03 | 2 | 16 | 3 | 0 | 0 | 17 |
+| last180d | 2026-07-05 | 2 | 17 | 3 | 1 | 0 | 17 |
+| 360d | 2026-01-06 | 4 | 31 | 3 | 2 | 0 | 33 |
+| last720d | 2025-01-11 | 8 | 76 | 3 | 15 | 4 | 97 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for yo lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:27:45Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:59:12Z._
