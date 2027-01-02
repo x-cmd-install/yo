@@ -7,7 +7,7 @@ about:
   latestVersion: "v8.1.0"
   latestRelease: "v8.1.0"
   latestPrerelease: "v6.0.0-beta.2"
-  collectedAt: 2027-01-01T06:58:51Z
+  collectedAt: 2027-01-02T06:25:40Z
 timeline:
   created: 2013-02-11
   lastCommit: 2026-12-07
@@ -20,70 +20,70 @@ popularity:
   fork: 406
   release: 50
   contributor: 70
-  pullRequest: 337
+  pullRequest: 340
   issue: 617
 language:
   JavaScript: 53386
 totalBytes: 53386
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
-    mergedPR: 16
-    openPR: 2
+    mergedPR: 5
+    openPR: 5
     closedIssue: 0
     openIssue: 0
     commit: 5
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
     mergedPR: 16
-    openPR: 3
+    openPR: 6
     closedIssue: 0
     openIssue: 0
     commit: 17
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 16
-    openPR: 3
+    openPR: 6
     closedIssue: 0
     openIssue: 0
     commit: 17
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
     mergedPR: 17
-    openPR: 3
+    openPR: 6
     closedIssue: 1
     openIssue: 0
     commit: 17
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 4
     mergedPR: 31
-    openPR: 3
+    openPR: 6
     closedIssue: 2
     openIssue: 0
     commit: 33
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 8
     mergedPR: 76
-    openPR: 3
+    openPR: 6
     closedIssue: 15
     openIssue: 4
     commit: 97
 total:
   release: 50
   mergedPR: 219
-  openPR: 3
+  openPR: 6
   closedIssue: 587
   openIssue: 30
   commit: 639
 ---
 path: /home/runner/.x-repo/github.com/yeoman/yo
-collectedAt: 2027-01-01T06:58:53Z
+collectedAt: 2027-01-02T06:25:43Z
 loc:
   Json:
     code: 12777
